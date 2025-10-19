@@ -30,7 +30,7 @@
     </nav>
 
     <!-- Hero Section -->
-    <section class="hero" id="home">
+    <section class="hero" id="home" style="background-image: url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 800%22><defs><linearGradient id=%22grad1%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:rgb(102,126,234);stop-opacity:0.9%22 /><stop offset=%2250%25%22 style=%22stop-color:rgb(118,75,162);stop-opacity:0.9%22 /><stop offset=%22100%25%22 style=%22stop-color:rgb(240,147,251);stop-opacity:0.9%22 /></linearGradient><pattern id=%22grid%22 width=%2240%22 height=%2240%22 patternUnits=%22userSpaceOnUse%22><path d=%22M 40 0 L 0 0 0 40%22 fill=%22none%22 stroke=%22rgba(255,255,255,0.1)%22 stroke-width=%221%22/></pattern></defs><rect width=%221200%22 height=%22800%22 fill=%22url(%23grad1)%22/><rect width=%221200%22 height=%22800%22 fill=%22url(%23grid)%22/><g opacity=%220.3%22><circle cx=%22200%22 cy=%22150%22 r=%2280%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22/><circle cx=%22200%22 cy=%22150%22 r=%2260%22 fill=%22none%22 stroke=%22white%22 stroke-width=%221%22/><polyline points=%22160,180 180,130 200,160 220,110 240,170%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22 stroke-linecap=%22round%22/></g><g opacity=%220.3%22><rect x=%221000%22 y=%22100%22 width=%22120%22 height=%2280%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22 rx=%2210%22/><line x1=%221020%22 y1=%22150%22 x2=%221100%22 y2=%22150%22 stroke=%22white%22 stroke-width=%221%22/><circle cx=%221030%22 cy=%22130%22 r=%223%22 fill=%22white%22/><circle cx=%221050%22 cy=%22130%22 r=%223%22 fill=%22white%22/><circle cx=%221070%22 cy=%22130%22 r=%223%22 fill=%22white%22/><circle cx=%221090%22 cy=%22130%22 r=%223%22 fill=%22white%22/></g><g opacity=%220.25%22><path d=%22M 100 600 L 150 500 L 200 550 L 250 450 L 300 520 L 350 400%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22/><circle cx=%22100%22 cy=%22600%22 r=%224%22 fill=%22white%22/><circle cx=%22150%22 cy=%22500%22 r=%224%22 fill=%22white%22/><circle cx=%22200%22 cy=%22550%22 r=%224%22 fill=%22white%22/><circle cx=%22250%22 cy=%22450%22 r=%224%22 fill=%22white%22/><circle cx=%22300%22 cy=%22520%22 r=%224%22 fill=%22white%22/><circle cx=%22350%22 cy=%22400%22 r=%224%22 fill=%22white%22/></g><g opacity=%220.2%22><text x=%22900%22 y=%22650%22 font-family=%22monospace%22 font-size=%2214%22 fill=%22white%22>&lt;code&gt;</text><text x=%22950%22 y=%22680%22 font-family=%22monospace%22 font-size=%2212%22 fill=%22white%22>API • DATA • GROWTH</text></g><g opacity=%220.3%22><g transform=%22translate(500, 200)%22><circle cx=%220%22 cy=%220%22 r=%2250%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22/><path d=%22M-30,-20 L-10,0 L10,-25 L30,5%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22 stroke-linecap=%22round%22/><text x=%22-15%22 y=%2250%22 font-family=%22Arial%22 font-size=%2216%22 fill=%22white%22 font-weight=%22bold%22>$</text></g></g></svg>');">
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <h1 class="hero-title">안녕하세요, <br><span class="highlight">방우성</span>입니다</h1>
@@ -52,21 +52,32 @@
                 <!-- Project Card 1 -->
                 <div class="project-card">
                     <div class="project-image">
-                        <div class="project-image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                                <line x1="8" y1="21" x2="16" y2="21"></line>
-                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                        <div class="project-image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); position: relative; overflow: hidden;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 250 250" preserveAspectRatio="xMidYMid slice">
+                                <defs><linearGradient id="dashGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:rgba(255,255,255,0.3);stop-opacity:1" /><stop offset="100%" style="stop-color:rgba(255,255,255,0.1);stop-opacity:1" /></linearGradient></defs>
+                                <rect width="250" height="250" fill="url(#dashGrad)"/>
+                                <rect x="20" y="20" width="210" height="210" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2" rx="10"/>
+                                <line x1="30" y1="80" x2="220" y2="80" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+                                <line x1="30" y1="150" x2="220" y2="150" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+                                <rect x="35" y="40" width="160" height="25" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1" rx="3"/>
+                                <circle cx="45" cy="50" r="3" fill="rgba(255,255,255,0.6)"/><line x1="50" y1="50" x2="70" y2="50" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                                <polyline points="40,120 60,100 80,110 100,85 120,105 140,90 160,100 180,75 200,95" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2" stroke-linecap="round"/>
+                                <rect x="40" y="160" width="15" height="40" fill="rgba(255,255,255,0.5)" rx="2"/>
+                                <rect x="65" y="145" width="15" height="55" fill="rgba(255,255,255,0.6)" rx="2"/>
+                                <rect x="90" y="155" width="15" height="45" fill="rgba(255,255,255,0.5)" rx="2"/>
+                                <rect x="115" y="140" width="15" height="60" fill="rgba(255,255,255,0.7)" rx="2"/>
+                                <rect x="140" y="150" width="15" height="50" fill="rgba(255,255,255,0.6)" rx="2"/>
+                                <rect x="165" y="135" width="15" height="65" fill="rgba(255,255,255,0.5)" rx="2"/>
                             </svg>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">E-Commerce Platform</h3>
-                        <p class="project-description">모던한 UI/UX를 갖춘 전자상거래 플랫폼. 반응형 디자인과 직관적인 사용자 경험을 제공합니다.</p>
+                        <h3 class="project-title">Financial Dashboard</h3>
+                        <p class="project-description">실시간 재무 데이터 시각화 대시보드. 투자 포트폴리오 관리 및 분석 기능을 제공합니다.</p>
                         <div class="project-tags">
                             <span class="tag">React</span>
                             <span class="tag">Node.js</span>
-                            <span class="tag">MongoDB</span>
+                            <span class="tag">Chart.js</span>
                         </div>
                         <a href="#" class="project-link">View Project →</a>
                     </div>
@@ -75,21 +86,42 @@
                 <!-- Project Card 2 -->
                 <div class="project-card">
                     <div class="project-image">
-                        <div class="project-image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-                                <path d="M2 17l10 5 10-5"></path>
-                                <path d="M2 12l10 5 10-5"></path>
+                        <div class="project-image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); position: relative; overflow: hidden;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 250 250" preserveAspectRatio="xMidYMid slice">
+                                <defs><linearGradient id="blockGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:rgba(255,255,255,0.3);stop-opacity:1" /><stop offset="100%" style="stop-color:rgba(255,255,255,0.1);stop-opacity:1" /></linearGradient></defs>
+                                <rect width="250" height="250" fill="url(#blockGrad)"/>
+                                <g opacity="0.8">
+                                  <rect x="30" y="30" width="50" height="50" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2" rx="5"/>
+                                  <text x="55" y="65" font-family="Arial" font-size="20" fill="rgba(255,255,255,0.7)" text-anchor="middle" font-weight="bold">₿</text>
+                                </g>
+                                <g opacity="0.7">
+                                  <rect x="100" y="30" width="50" height="50" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2" rx="5"/>
+                                  <circle cx="125" cy="55" r="8" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/>
+                                  <circle cx="125" cy="55" r="4" fill="rgba(255,255,255,0.6)"/>
+                                </g>
+                                <g opacity="0.6">
+                                  <rect x="170" y="30" width="50" height="50" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2" rx="5"/>
+                                  <text x="195" y="65" font-family="Arial" font-size="24" fill="rgba(255,255,255,0.6)" text-anchor="middle">⚡</text>
+                                </g>
+                                <line x1="55" y1="100" x2="85" y2="140" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+                                <line x1="125" y1="100" x2="125" y2="140" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+                                <line x1="195" y1="100" x2="165" y2="140" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+                                <circle cx="55" cy="150" r="8" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2"/>
+                                <circle cx="125" cy="150" r="8" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2"/>
+                                <circle cx="195" cy="150" r="8" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2"/>
+                                <path d="M 50 170 Q 75 160 100 175" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-dasharray="3,3"/>
+                                <path d="M 120 170 Q 145 160 170 175" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-dasharray="3,3"/>
+                                <path d="M 190 170 Q 165 160 140 175" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-dasharray="3,3"/>
                             </svg>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Task Management App</h3>
-                        <p class="project-description">팀 협업을 위한 태스크 관리 애플리케이션. 드래그 앤 드롭 기능과 실시간 업데이트를 지원합니다.</p>
+                        <h3 class="project-title">Blockchain Finance</h3>
+                        <p class="project-description">분산 금융 플랫폼 구축. 암호화폐 거래 및 스마트 계약 기반 금융 서비스입니다.</p>
                         <div class="project-tags">
-                            <span class="tag">Vue.js</span>
-                            <span class="tag">Firebase</span>
-                            <span class="tag">Tailwind</span>
+                            <span class="tag">Web3.js</span>
+                            <span class="tag">Smart Contracts</span>
+                            <span class="tag">DeFi</span>
                         </div>
                         <a href="#" class="project-link">View Project →</a>
                     </div>
@@ -98,21 +130,31 @@
                 <!-- Project Card 3 -->
                 <div class="project-card">
                     <div class="project-image">
-                        <div class="project-image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="10"></circle>
-                                <line x1="2" y1="12" x2="22" y2="12"></line>
-                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        <div class="project-image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); position: relative; overflow: hidden;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 250 250" preserveAspectRatio="xMidYMid slice">
+                                <defs><linearGradient id="analyticsGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:rgba(255,255,255,0.3);stop-opacity:1" /><stop offset="100%" style="stop-color:rgba(255,255,255,0.1);stop-opacity:1" /></linearGradient></defs>
+                                <rect width="250" height="250" fill="url(#analyticsGrad)"/>
+                                <circle cx="125" cy="120" r="70" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+                                <circle cx="125" cy="120" r="50" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+                                <circle cx="125" cy="120" r="30" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+                                <path d="M 125 50 A 70 70 0 0 1 195 120" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="8" stroke-linecap="round"/>
+                                <path d="M 195 120 A 70 70 0 0 1 125 190" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="8" stroke-linecap="round"/>
+                                <path d="M 125 190 A 70 70 0 0 1 55 120" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="8" stroke-linecap="round"/>
+                                <path d="M 55 120 A 70 70 0 0 1 125 50" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="8" stroke-linecap="round"/>
+                                <text x="125" y="130" font-family="Arial" font-size="28" fill="rgba(255,255,255,0.8)" text-anchor="middle" font-weight="bold">%</text>
+                                <circle cx="125" cy="120" r="4" fill="rgba(255,255,255,0.8)"/>
+                                <line x1="125" y1="120" x2="170" y2="70" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/>
+                                <line x1="125" y1="120" x2="180" y2="150" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/>
                             </svg>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Portfolio Website</h3>
-                        <p class="project-description">개인 포트폴리오 웹사이트. 미니멀한 디자인과 부드러운 애니메이션으로 작품을 효과적으로 전달합니다.</p>
+                        <h3 class="project-title">Portfolio Analytics</h3>
+                        <p class="project-description">개인 자산 포트폴리오 분석 도구. 성과 분석, 리스크 평가 및 최적화 제안을 제공합니다.</p>
                         <div class="project-tags">
-                            <span class="tag">HTML</span>
-                            <span class="tag">CSS</span>
-                            <span class="tag">JavaScript</span>
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">D3.js</span>
+                            <span class="tag">Python API</span>
                         </div>
                         <a href="#" class="project-link">View Project →</a>
                     </div>

@@ -386,7 +386,16 @@ ul {
    =========================== */
 .contact {
     padding: 5rem 0;
-    background-color: var(--bg-white);
+    background-color: #1f2937;
+    color: #ffffff;
+}
+
+.contact .section-title {
+    color: #ffffff;
+}
+
+.contact .section-subtitle {
+    color: #d1d5db;
 }
 
 .contact-wrapper {
@@ -423,11 +432,11 @@ ul {
 .contact-item h4 {
     font-size: 1.1rem;
     margin-bottom: 0.25rem;
-    color: var(--text-dark);
+    color: #ffffff;
 }
 
 .contact-item p {
-    color: var(--text-light);
+    color: #d1d5db;
 }
 
 .contact-form {
